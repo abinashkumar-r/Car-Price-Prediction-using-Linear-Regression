@@ -118,7 +118,7 @@ These metrics help assess how well the model predicts car prices.
 
 Clone the repository:
 
-git clone https://github.com/your-username/Car-Price-Prediction.git
+git clone https://github.com/abinashkumar-r/Car-Price-Prediction.git
 
 
 Navigate to the project folder:
